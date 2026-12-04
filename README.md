@@ -1,4 +1,15 @@
-# teste_magazine_brindes
+# CRUD de usuários para Magazine Brindes
+
+Repositório de um exercício de cadastro de usuários usando Laravel e MySQL.
+
+## Como explorar o projeto
+
+A raiz pública apresenta documentação e licença. A execução depende da localização do código da aplicação.
+
+Licença [MIT](LICENSE).
+
+## Documentação original
+
 CRUD de usuários
 
 Esse sistema de CRUD básico foi criado usando Laravel com banco de dados mysql.
@@ -17,4 +28,3 @@ Esse sistema de CRUD básico foi criado usando Laravel com banco de dados mysql.
 6 - Quando concluir digite o comando php artisan serve que será executando um servidor local indicando qual a porta em que o projeto estará rodando que por padrão é localhost:8000. Abra o navegador e digite o endereço na url.
 
 Agora a aplicação deverá está rodando e é só fazer os testes.
-
